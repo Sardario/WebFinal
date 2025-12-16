@@ -1,0 +1,220 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+header {
+    background-color: #1a5f7a;
+color: white;
+padding: 20px 0;
+
+
+}
+.header2{
+    background-color: #1a5f7a;
+}
+
+.container > h1{
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(255, 255, 255);
+}
+.heading{
+    position: absolute; top: 20px; right: 20px;
+    display: flex;
+    gap: 30px;
+    margin-right: 180px; 
+    cursor: pointer;
+    font-size: 20px;
+    margin-top: 20px;
+    color: white;
+}
+h1{
+    margin-left: 180px;
+}
+p{
+    margin-top: 10px;
+    margin-left: 180px;
+    font-size: 15px;
+   font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif 
+   
+}
+
+.heading a {
+    color: #ffd166;
+}
+
+.hero {
+    background-image: 
+                      url('https://images.unsplash.com/photo-1551632811-561732d1e306?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 150px;   
+}
+
+.hero-content h2 {
+    font-size: 46px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 16px;
+    margin-bottom: 20px;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+ 
+.qw1{
+    text-align: center;
+    margin-top: 50px;
+    margin-left: 150px;
+    margin-right: 150px;
+    font-size: 50px;
+    color:#1a5f7a
+    
+}
+.about-image img{
+    width: 40%;
+    margin-left: 180px;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    float: left;
+
+}
+.about-image p{
+
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+      font-size: 30px;
+      margin-right: 180px;
+}   
+.qw2{
+    text-align: center;
+    margin-top: 50px;
+    margin-left: 150px;
+    margin-right: 150px;
+    font-size: 50px;
+    color:#1a5f7a
+}
+.room-image img{
+    width: 25%;
+    margin-top: 5px;
+    margin-left: 105px;
+    
+}
+
+.btn{
+   
+    margin-left:1200px ;
+    
+}
+.btn button{
+    height: 50px;
+    width: 200px;
+    color: white;
+    background-color: #1a5f7a;
+    font-size: 20px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+    
+    
+}
+.btn2{
+    
+    margin-left:600px;
+    
+}
+.btn2 button{
+    height: 50px;
+    width: 200px;
+  color: white;
+    background-color: #1a5f7a;
+    font-size: 20px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+    
+}
+.btn3{
+    margin-left: 180px;
+}
+.btn3 button{
+    height: 50px;
+    width: 200px;
+    color: white;
+    background-color: #1a5f7a;
+    font-size: 20px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+    
+}
+.allfotes{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+}
+.fot1
+        {
+    background-color: #1a5f7a;
+    margin-top: 20px;
+    height: 300px;
+}
+.fot1 > h1{
+    margin-top: 30px;
+    font-size: 35px;
+    margin-left: 180px;
+}
+.fot1 > p{
+    font-size: 20px;
+    
+}
+.fot1 > h2{
+    margin-top: 0px;
+    margin-left: 180px;
+}
+.p1{
+    margin-left: 800px;
+}
+#h2d{
+    margin-left: 800px;
+}
+
+.booking-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 50px;
+    margin-left: 400px;
+}
+
+.form-container, .booking-summary {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.form-container h2, .booking-summary h3 {
+    color: #1a5f7a;
+    margin-bottom: 25px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    color: #555;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px 2px;
+    border-radius: 4px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1rem;
+
+}
+
+.body2{ 
+    background-size: cover;
+    background-position: center;    
+    background-image: url("trdbkv.png");
+}

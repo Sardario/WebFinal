@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+</head>
+<body class ="body2">
+      <header class="container"> 
+    <h1 >Boomerang</h1>
+    <p>Отель на берегу Иссык-Куля</p>
+    <div class="heading" id="hd1">
+    
+  <a href="index.html">Главная</a>
+  <a style="color: white;"href="booking.html">Бронирование</a>
+    </div> 
+    </header>
+     <section class="section booking-form-section">
+        <div class="container">
+            <div class="booking-content">
+                <div class="form-container">
+                    <h2>Форма бронирования</h2>
+                    
+                    <form id="bookingForm">
+                        <div class="form-group">
+                            <label for="roomType">Тип номера:</label>
+                            <select id="roomType" name="roomType" required>
+                                <option value="">Выберите тип номера</option>
+                                <option value="triple">Трехместный номер (3500 сом/ночь) - 5 номеров</option>
+                                <option value="double">Двухместный номер (2800 сом/ночь) - 3 номера</option>
+                                <option value="family">Семейный номер (5500 сом/ночь) - 1 номер</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="checkIn">Дата заезда:</label>
+                                <input type="date" id="checkIn" name="checkIn" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="checkOut">Дата выезда:</label>
+                                <input type="date" id="checkOut" name="checkOut" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="adults">Взрослые:</label>
+                                <select id="adults" name="adults" required>
+                                    <option value="1">1</option>
+                                    <option value="2" selected>2</option>
+                                    <option value="3">3</option>
+                                    <option value="4">4</option>
+                                    <option value="5">5</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="children">Дети:</label>
+                                <select id="children" name="children">
+                                    <option value="0" selected>0</option>
+                                    <option value="1">1</option>
+                                    <option value="2">2</option>
+                                    <option value="3">3</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="guestName">ФИО:</label>
+                            <input type="text" id="guestName" name="guestName" placeholder="Введите ваше полное имя" required>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email:</label>
+                                <input type="email" id="email" name="email" placeholder="example@email.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Телефон:</label>
+                                <input type="tel" id="phone" name="phone" placeholder="+996 XXX XXX XXX" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="specialRequests">Особые пожелания:</label>
+                            <textarea id="specialRequests" name="specialRequests" rows="4" placeholder="Дополнительные пожелания к бронированию..."></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <div class="checkbox-group">
+                                <input type="checkbox" id="agreeTerms" name="agreeTerms" required>
+                                <label for="agreeTerms">Я согласен с условиями бронирования и политикой конфиденциальности</label>
+                            </div>
+                        </div>
+                        
+                        <div class="form-submit">
+                            <button type="submit" class="btn-primary">Забронировать номер</button>
+                        </div>
+                    </form>
+                </div>
+                <div>
+                    
+                </div>
+                
+</body>
+</html>
